@@ -1,1 +1,1 @@
-Hello World from Red Hat Lab!
+I just modified this file in RHEL!
